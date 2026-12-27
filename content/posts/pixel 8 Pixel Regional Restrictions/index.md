@@ -1,8 +1,8 @@
 +++
 title = "bypassing region restrictions on pixel 8"
 description = "future guide to myself on how i got hotspot working on my pixel 8"
-date = 2026-11-27
-updated = 2026-11-27
+date = 2026-12-27
+# updated = 2026-11-27
 draft = false
 
 [taxonomies]
@@ -19,7 +19,7 @@ mermaid = true       # Enables Mermaid diagrams
 °l||l°l||l°l||l°l||l°l||l°l||l°l||l°l||l°l||l°l||l°
 # introduction :
 
-since i got my pixel 8 from ebay a couple of features havent worked due to the nature of my unsupported location. (hotspot 2.5/5/6ghz - 5G - vowifi ...).
+since i got my pixel 8 from ebay a couple of features havent worked due to the nature of my unsupported location. (hotspot 2.4/5/6ghz - 5G - vowifi ...).
 
 as i found out later on this was no hardware problem but merely another episode of Google’s arbitrary geo-lock [***bullshit***](https://support.google.com/pixelphone/thread/257672674/pixel-8-hotspot-not-working-immediately-switches-off-error?hl=en).
 
@@ -67,3 +67,7 @@ install lineageOS --> root with magisk --> install the module --> fuck up google
     freedome by xkcd
   </figcaption>
 </figure>
+
+> [!TIP]
+> [delta](https://delta.shadoe.dev/) can be used to add some much needed controle to the hotspot feature. 
+(from my experiece the app is unstable, crashes regularly requiring manual force restarts)
