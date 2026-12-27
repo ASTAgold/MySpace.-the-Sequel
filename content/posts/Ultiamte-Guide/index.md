@@ -3,7 +3,7 @@ title = "The Ultimate Zola & Serene Writing Cheat Sheet"
 description = "A complete reference post testing typography, code blocks, math, diagrams, and embedded media."
 date = 2026-09-29
 updated = 2026-09-29
-draft = false
+draft = true
 
 [taxonomies]
 categories = ["Guides"]
