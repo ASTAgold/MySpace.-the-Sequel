@@ -32,11 +32,11 @@ well now i'v had enought of this shit already, plus i'v always wanted to put a c
 now to bypass this restriction we need to understand it first:
 
 - google restricts cellular and wireless feature using a country allowlist.
-- the country is detectmited on the radio hardware layer CountryCode given gotten from the cell towers it connected to. thus bypassing any form of ip spoofing - vpn tunnling ...
+- the country is detectmited on the radio hardware layer CountryCode given gotten from the cell towers it connected to. thus bypassing any form of ip spoofing - vpn tunneling ...
 - when airplane mode avtive the country code is retreived from nearby wifi routers (802.11d country information)
 
 ### solution : Pixel-Regional-Restrictions-Disabler
-[Pixel-Regional-Restrictions-Disabler](https://github.com/klab7/Pixel-Regional-Restrictions-Disabler) is a magisk module taht bypasses all that by overriding some stuff im wont pretend i understand.
+[Pixel-Regional-Restrictions-Disabler](https://github.com/klab7/Pixel-Regional-Restrictions-Disabler) is a magisk module taht bypasses all that by overriding some stuff i wont pretend i understand.
 
 ![Pixel-Regional-Restrictions-Disabler](reposhot-klab7-Pixel-Regional-Restrictions-Disabler.png)
 
@@ -46,14 +46,14 @@ install lineageOS --> root with magisk --> install the module --> fuck up google
 ---
 
 # executing the plan : 
-**installing lineageOS** : follow the officel install [guide](https://wiki.lineageos.org/devices/shiba/install/), as the guide stats with will wipe ur device out, soo backups are a must before starting. 
+**installing lineageOS** : follow the officel install [guide](https://wiki.lineageos.org/devices/shiba/install/), as the guide states, this will wipe ur device, soo backups are a must before starting. 
 
 > [!WARNING]
-> the guide is straight forward and easy to whoever follows all the instrcution and heeds all its warning. i recommend reading throught eveything step by step and preparing any files prior to starting.
+> the guide is straightforward and easy to whoever follows all the instrcution and heeds all its warning. i recommend reading throught eveything step by step and preparing any files prior to starting.
 
-**root with magisk**  : there are multiple [guides](https://topjohnwu.github.io/Magisk/install.html) for this step on the internet, but generally this step involes sideloading a package into ur phone in bootlaoder or fastboot mode from a pc.
+**root with magisk**  : there are multiple [guides](https://topjohnwu.github.io/Magisk/install.html) for this step on the internet, but generally this step involves sideloading a package into ur phone in bootlaoder or fastboot mode from a pc.
 
-**installing the module** : its should be a standard magisk install ;)
+**installing the module** : should be a standard magisk module install ;)
 
 ![instructions](inst.png)
 
@@ -62,9 +62,9 @@ install lineageOS --> root with magisk --> install the module --> fuck up google
 <!-- ![freedome](freedom.png) -->
 
 <figure style="text-align: center; margin: 2rem 0;">
-  <img src="freedom.png" alt="Close-up of the PCB" style="max-width: 85%; border-radius: 8px;" loading="lazy">
+  <img src="freedom.png" alt="Freedom comic by xkcd" style="max-width: 85%; border-radius: 8px; filter: invert(0.88);" loading="lazy">
   <figcaption style="font-size: 0.9em; opacity: 0.75; margin-top: 0.5rem;">
-    freedome by xkcd
+    freedom by xkcd
   </figcaption>
 </figure>
 
